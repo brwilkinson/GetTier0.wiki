@@ -3,7 +3,7 @@ Current Tests that are being performed * All known
 
 |                                                                                                                |                   |          |                     |                        |               | 
 |----------------------------------------------------------------------------------------------------------------|-------------------|----------|---------------------|------------------------|---------------| 
-| Criteria                                                                                                       | Category          | In Scope |                     |                        | Test Group ID | 
+| **Criteria**                                                                                                       | **Category**          | **In Scope** |                     |                        | **Test Group ID** | 
 | System is a Domain Controller                                                                                  | Host Control      | Yes      |                     |                        |               | 
 | Can access admin share on a domain controller                                                                  | Host Control      | Yes      |                     |                        |               | 
 | Has write share access to Netlogon                                                                             | Host Control      | Yes      |                     |                        |               | 
