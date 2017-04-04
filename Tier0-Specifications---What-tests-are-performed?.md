@@ -16,7 +16,7 @@ Current Tests that are being performed * All known
 | DRSM user account                                                                                              | Host Control      | Yes      | Not yet implemented |                        |               | 
 | Principal with ILO/BMC access to a Domain Controller                                                           | Host Control      | Yes      |                     |                        |               | 
 | System where ILO/BMC user accounts are exposed                                                                 | Host Control      | Yes      |                     |                        |               | 
-| Principal has write access to OUs that tier0 principals �is member of                                          | Directory Control | Yes      | Not yet implemented |                        |               | 
+| Principal has write access to OUs that tier0 principals is member of                                          | Directory Control | Yes      | Not yet implemented |                        |               | 
 | Has User Right: Act as part of the operating system (SeTcbPrivilege)                                           | Host Control      | Yes      |                     |                        | 6             | 
 | Has User Right: Allow log on locally ? (SeInteractiveLogonRight )                                              | Host Control      | Yes      |                     |                        | 6             | 
 | Has User Right: Allow log on through Terminal Services (SeRemoteInteractiveLogonRight)                         | Host Control      | Yes      |                     |                        | 6             | 
