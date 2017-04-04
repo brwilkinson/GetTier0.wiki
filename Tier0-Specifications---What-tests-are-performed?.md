@@ -1,5 +1,3 @@
-Welcome to the GetTier0 wiki!
-
 Current Tests that are being performed * All known 
 
 
